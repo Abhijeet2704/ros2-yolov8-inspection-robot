@@ -1,0 +1,6 @@
+string command
+int32 pipeline_id
+---
+bool success
+string message
+int32 anomalies_detected
